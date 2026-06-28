@@ -1,0 +1,9 @@
+[package]
+name = "wp-html-entities-rs"
+version = "0.1.1"
+edition = "2024"
+description = "Rust port of WordPress/Elementor package wp-html-entities-rs"
+license = "GPL-2.0"
+
+[dependencies]
+html-escape = "0.2.13"
